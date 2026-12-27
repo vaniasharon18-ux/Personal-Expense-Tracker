@@ -1,0 +1,15 @@
+
+# Compiled C++ programs
+*.exe
+*.o
+
+# Personal expense data
+expenses.txt
+budgets.txt
+
+# Editor settings
+.vscode/
+
+# Generated build files
+.dist/
+dist/
